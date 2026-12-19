@@ -3,7 +3,7 @@
 <h2>👨‍💻 Information Technology Projects & Tutorials:</h2>
 
 - <b>Cloud Security</b>
-  -[Azure](https://github.com/husselltech/security-portfolio)
+  - [Azure](https://github.com/husselltech/security-portfolio)
 - <b>osTicket (Help Desk Ticketing System)</b>
   - [osTicket 1: Azure Cloud Configuration and Installation](https://github.com/husselltech/osTicket-Azure-Cloud-Configuration-Installation)
   - [osTicket 2: Configuration for Deployment](https://github.com/husselltech/osTicket2-Config-Deployment)
