@@ -1,4 +1,4 @@
-<h1>Hi, I'm Nate, an <a href="https://linkedin.com/in/nhussell">IT Analyst</a></h1>
+<h1>Hi, I'm Nate, an <a href="https://linkedin.com/in/nhussell">IT Professional</a></h1>
 
 <h2>👨‍💻 Information Technology Projects & Tutorials:</h2>
 
